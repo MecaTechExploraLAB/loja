@@ -27,3 +27,6 @@ body:not(.kid) .b.o{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px 
 body:not(.kid) .capa{box-shadow:0 0 0 2px var(--ink),0 18px 36px #0b1f4540}body:not(.kid) .foto,body:not(.kid) .im .sv{border:2.5px solid var(--ink)}
 body:not(.kid) .tint{background:#fff;border-block:2px solid var(--ink)}body:not(.kid) .fim .b{background:#FFC83D;color:var(--ink)}body:not(.kid) .fim .b:hover{background:#FFD76E}
 body:not(.kid) .ri{background:#DCE6F2;border:2px solid var(--ink)}body:not(.kid) .cont li{border-color:#0B1F4526}a{color:#0068C9}body:not(.kid) details{border-color:#0B1F4530}
+
+/* padrao dos botoes do MecaTechExplora */
+@font-face{font-family:Barlow;font-weight:700;font-display:swap;src:url(/mecatech-lab/play/assets/barlow-latin-700-normal.woff2)}body:not(.kid) .b,body:not(.kid) .fim .b{border-radius:14px;border:3px solid #0B1F45;box-shadow:none;font:700 18px/1.15 Barlow,Inter,sans-serif;min-height:50px;padding:8px 20px;background:#FF8A1F;color:#0B1F45}body:not(.kid) .b.o{background:#fff;color:#0B1F45;box-shadow:none}body:not(.kid) .b:hover,body:not(.kid) .fim .b:hover{background:#FF8A1F;filter:brightness(.94)}body:not(.kid) .b.o:hover{background:#fff}
