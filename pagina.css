@@ -1,8 +1,8 @@
-@font-face{font-family:Fredoka;font-weight:400;font-display:swap;src:url(fredoka-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(/mecatech-lab/play/assets/barlow-latin-500-normal.woff2)}@font-face{font-family:Barlow;font-weight:700;font-display:swap;src:url(/mecatech-lab/play/assets/barlow-latin-700-normal.woff2)}@font-face{font-family:Chakra;font-weight:700;font-display:swap;src:url(/mecatech-lab/play/assets/chakra-petch-latin-700-normal.woff2)}@font-face{font-family:Fredoka;font-weight:400;font-display:swap;src:url(fredoka-latin-400-normal.woff2)}
 @font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fredoka-latin-600-normal.woff2)}
-:root{--n:#0B1F45;--n2:#0B1F45;--c:#0068C9;--ink:#0B1F45;--mut:#465672;--li:#C3D0E0;--ti:#fff;--hd:Inter,system-ui,sans-serif;--bt:#fff}
+:root{--n:#0B1F45;--n2:#0B1F45;--c:#0068C9;--ink:#0B1F45;--mut:#465672;--li:#C3D0E0;--ti:#fff;--hd:Chakra,Barlow,system-ui,sans-serif;--bt:#fff}
 .kid{--n:#0E6FA8;--n2:#0A5C8C;--c:#FFD43B;--ti:#FFF3C4;--hd:Fredoka,system-ui,sans-serif;--bt:#14213D}
-*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;padding-bottom:78px}.kid{font-family:Fredoka,system-ui,sans-serif;font-size:18px}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;padding-bottom:78px}.kid{font-family:Fredoka,system-ui,sans-serif;font-size:18px}
 h1,h2{font-family:var(--hd);line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(33px,5.2vw,52px)}h2{font-size:clamp(26px,3.4vw,36px)}p{margin:12px 0 0;max-width:64ch}img{max-width:100%;height:auto;display:block}a{color:#00618F}
 :focus-visible{outline:3px solid #0077B6;outline-offset:3px}.w{max-width:1100px;margin:auto;padding-inline:max(4vw,18px)}section{padding:clamp(44px,6vw,76px) 0}.sub{color:var(--mut)}
 .hero{background:var(--n);color:#F1F5F9;padding-bottom:clamp(36px,5vw,64px)}.hero :focus-visible{outline-color:#fff}.top{padding-block:14px}.top a{color:var(--c);display:inline-flex;align-items:center;gap:10px;padding:8px 0;font-size:16px}.hh{display:grid;gap:30px;align-items:center}.hh p{font-size:19px;color:#C9D6E8}.kid .hh p{color:#EAF6FF}.hh .mini{font-size:15px;color:#A9B7CC}.kid .hh .mini{color:#EAF6FF}
